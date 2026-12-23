@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "care": {
+    "pets": 1,
+    "fish": 0,
+    "matcha": 1,
+    "yarn": 0,
+    "hearts": 5,
+    "lastCareAt": "2026-12-23T11:00:00.000Z",
+    "lastCareBy": "knowprasad",
+    "activeHat": "none",
+    "activeProp": "none",
+    "activePropUntil": null,
+    "bubbleOverride": null,
+    "bubbleUntil": null
+  },
+  "stamps": [
+    {
+      "id": "seed-knowprasad",
+      "prop": "coffee",
+      "user": "knowprasad",
+      "note": "Welcome to my corner — leave a souvenir on neko's shelf!",
+      "at": "2026-12-23T11:00:00.000Z"
+    }
+  ],
+  "connect4": {
+    "board": [
+      [0, 0, 0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0, 0, 0]
+    ],
+    "status": "playing",
+    "winnerCells": [],
+    "lastMove": null,
+    "nekoLastMove": null,
+    "score": {
+      "humans": 0,
+      "neko": 0,
+      "draws": 0
+    },
+    "movesCount": 0
+  },
+  "cooldowns": {}
+}
