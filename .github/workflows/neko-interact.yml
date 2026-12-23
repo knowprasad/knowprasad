@@ -1,0 +1,122 @@
+name: Neko Interactive Playground
+
+on:
+  issues:
+    types: [opened]
+
+concurrency:
+  group: profile-assets
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  interact:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Checkout YourTomo engine
+        uses: actions/checkout@v4
+        with:
+          repository: knowprasad/YourTomo
+          ref: main
+          path: _yourtomo
+          fetch-depth: 1
+
+      - name: Set up Bun
+        uses: oven-sh/setup-bun@v2
+        with:
+          bun-version-file: _yourtomo/.bun-version
+
+      - name: Prepare output branch worktree
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          if git ls-remote --exit-code --heads origin output >/dev/null 2>&1; then
+            git clone --depth 1 --branch output "https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git" _out
+          else
+            mkdir -p _out
+            git -C _out init -b output
+            git -C _out remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git"
+          fi
+          mkdir -p _out/dist _out/data
+          if [ ! -f _out/data/neko-state.json ] && [ -f data/neko-state.json ]; then
+            cp data/neko-state.json _out/data/neko-state.json
+          fi
+
+      - name: Process visitor interaction
+        id: interact
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+          ISSUE_AUTHOR_TYPE: ${{ github.event.issue.user.type }}
+          STATE_FILE: _out/data/neko-state.json
+          OUT_DIR: _out/dist
+          README_FILE: README.md
+          REPLY_FILE: _reply.md
+        run: bun _yourtomo/interact.ts
+
+      - name: Re-render Neko hero card on care change
+        if: steps.interact.outputs.care_changed == 'true'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PET_USER: knowprasad
+          PET_STYLE: mochi
+          PET_THEME: mochi
+          PET_HERO_NAME: "Shubham Prasad"
+          PET_HERO_ROLE: "AI & Full-Stack Engineer"
+          PET_HERO_FIELDS: "LLM systems · developer tools · open-source"
+          PET_TZ_OFFSET_MINUTES: "330"
+          PET_WATCHED_REPOS: "YourTomo,platewise-rag,blooddonation"
+          PET_CAT_NAME: "neko"
+          PET_INTERACTION_FILE: _out/data/neko-state.json
+          PET_OUTPUT_DIR: _out/dist
+          PET_ATTRIBUTION: "false"
+        run: bun _yourtomo/generate.ts
+
+      - name: Publish updated SVGs & state to output branch
+        if: steps.interact.outputs.changed == 'true'
+        run: |
+          cd _out
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dist data
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update neko playground state [skip ci]"
+            git push -u origin output
+          fi
+
+      - name: Bump README cache-buster & guestbook log on main
+        if: steps.interact.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh neko playground preview [skip ci]"
+            git pull --rebase origin main
+            git push origin main
+          fi
+
+      - name: Reply, label, and close matched interactive issue
+        if: steps.interact.outputs.matched == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          REPO: ${{ github.repository }}
+        run: |
+          if [ -s _reply.md ]; then
+            gh issue comment "$ISSUE_NUMBER" --repo "$REPO" --body-file _reply.md
+          fi
+          gh label create interactive --repo "$REPO" --color "f2b3c3" --description "Neko interactive playground command" 2>/dev/null || true
+          gh issue edit "$ISSUE_NUMBER" --repo "$REPO" --add-label interactive
+          gh issue close "$ISSUE_NUMBER" --repo "$REPO" --reason completed

@@ -1,188 +1,452 @@
+<!-- NEKO-INTERACT:START -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/knowprasad/knowprasad/main/banner.svg" width="100%" alt="Shubham Prasad - AI & Full-Stack Engineer, LLM, RAG, Full-Stack">
-</p>
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=900&color=6D28D9&center=true&vCenter=true&repeat=true&width=820&lines=AI+%26+Full-Stack+Engineer;GenAI+%2F+RAG+%2F+LangChain+%2F+MCP;Open-source+%2F+YourTomo+creator;Competitive+Programmer+(C%2B%2B)" alt="Typing SVG" />
-</p>
-
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/knowprasad"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:prsdx.dev@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://x.com/knowprasad"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"></a>
-  <a href="https://github.com/knowprasad"><img src="https://komarev.com/ghpvc/?username=knowprasad&style=for-the-badge&color=6A5AF9" alt="Profile views"></a>
+  <a href="https://github.com/knowprasad/YourTomo" title="Powered by YourTomo — click to inspect the source">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/knowprasad/knowprasad/output/dist/neko-hero.svg?v=1">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/knowprasad/knowprasad/output/dist/neko-hero-light.svg?v=1">
+      <img alt="Shubham Prasad — AI & Full-Stack Engineer, with animated Mochi cat neko" src="https://raw.githubusercontent.com/knowprasad/knowprasad/output/dist/neko-hero-light.svg?v=1" width="100%">
+    </picture>
+  </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/search?q=org:kestra-io+author:knowprasad+is:pr+is:merged&type=pullrequests"><img src="https://img.shields.io/badge/18%20PRs%20MERGED-KESTRA-1F232C?style=for-the-badge&logo=github&logoColor=200062&labelColor=CDC5FF" alt="18 PRs Merged - Kestra Contributor"></a>
-  <a href="https://github.com/sympy/sympy/pulls?q=is:pr+author:knowprasad+is:merged"><img src="https://img.shields.io/badge/SymPy-5%20PRs%20Merged-3B5526?style=for-the-badge&logo=sympy&logoColor=white" alt="SymPy 5 PRs Merged"></a>
+  <samp>
+    <a href="https://www.linkedin.com/in/knowprasad">linkedin</a> &middot;
+    <a href="https://x.com/knowprasad">x</a> &middot;
+    <a href="mailto:prsdx.dev@gmail.com">email</a> &middot;
+    <a href="https://codeforces.com/profile/prsdx">codeforces</a> &middot;
+    <a href="https://github.com/knowprasad/YourTomo">yourtomo</a>
+  </samp>
 </p>
-
-
-<img src="https://img.shields.io/badge/-About_Me-6d28d9?style=flat-square&logoColor=white" height="30"/>
-
-> **AI & Full-Stack Engineer** — building production **LLM / RAG** apps and full-stack SaaS, and shipping them.
-
-- 🎓 **IT undergraduate @ ABV IIITM Gwalior** — strong on **Python**, **TypeScript**, scalable APIs & AI product thinking
-- 🧠 **RAG / Generative AI**: **PlateWise 2.0** — a document-intelligence SaaS (upload PDF/DOCX/PPTX → grounded answers) with a **live demo**
-- 🤖 **Agentic AI** with **LangChain + MCP** tool-calling for multi-hop research
-- ⚡ **Open-source contributor** @ [Kestra](https://github.com/kestra-io/kestra) (17 PRs) · [SymPy](https://github.com/sympy/sympy) (5 PRs) · [OpenTelemetry](https://github.com/open-telemetry/opentelemetry-python) · [MetaBrainz](https://github.com/metabrainz/picard)
-- 🐙 Author of **YourTomo** — an open-source **GitHub Action** (TypeScript · Bun); the pixel cat on this very profile
-- 🥇 **Competitive programmer** (C++) — Codeforces
-- 🎯 **Actively open** to SDE / AI internships and full-stack roles
-- 📬 prsdx.dev@gmail.com · [LinkedIn](https://www.linkedin.com/in/knowprasad) · [@knowprasad](https://x.com/knowprasad)
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/knowprasad/knowprasad/main/dist/pet.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/knowprasad/knowprasad/main/dist/pet-light.svg">
-  <img alt="neko - a pixel cat that reacts to my real GitHub activity" src="https://raw.githubusercontent.com/knowprasad/knowprasad/main/dist/pet.svg" width="100%">
-</picture>
-
-<img src="https://img.shields.io/badge/-Stack-6d28d9?style=flat-square&logoColor=white" height="30"/>
-
-<div align="center">
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**AI / RAG / ML**
-
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googleGemini&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFAE33?style=flat-square&logo=huggingface&logoColor=black)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square&logo=groq&logoColor=white)
-![RAG (pgvector)](https://img.shields.io/badge/RAG_(pgvector)-A855F7?style=flat-square&logoColor=white)
-![sentence-transformers](https://img.shields.io/badge/sentence--transformers-6366F1?style=flat-square&logoColor=white)
-![SymPy](https://img.shields.io/badge/SymPy-3B5526?style=flat-square&logo=sympy&logoColor=white)
-
-**Backend**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
-![Uvicorn](https://img.shields.io/badge/Uvicorn-499848?style=flat-square&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-![bcrypt](https://img.shields.io/badge/bcrypt-2563EB?style=flat-square&logoColor=white)
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white)
-![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
-![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white)
-![Axios](https://img.shields.io/badge/Axios-5A29E4?style=flat-square&logo=axios&logoColor=white)
-
-**Data**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![pgvector](https://img.shields.io/badge/pgvector-316192?style=flat-square&logoColor=white)
-![IndexedDB](https://img.shields.io/badge/IndexedDB-1A73E8?style=flat-square&logoColor=white)
-
-**Tools / Infra**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Bun](https://img.shields.io/badge/Bun-FBF0DF?style=flat-square&logo=bun&logoColor=black)
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white)
-![httpx](https://img.shields.io/badge/httpx-FC7018?style=flat-square&logoColor=white)
-![Kestra](https://img.shields.io/badge/Kestra-8405FF?style=flat-square&logo=kestra&logoColor=white)
-![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-4053D6?style=flat-square&logo=opentelemetry&logoColor=white)
-
-</div>
-
-<img src="https://img.shields.io/badge/-Featured_Projects-6d28d9?style=flat-square&logoColor=white" height="30"/>
-
-| Project | What it does | Built with | Links |
-|---|---|---|---|
-| **PlateWise 2.0** | **RAG**-powered **Generative AI** document-intelligence SaaS — upload PDFs/DOCX/PPTX and ask questions for grounded answers (culinary domain) | FastAPI · React/TS · Supabase **pgvector** · sentence-transformers · Gemini/Groq · Docker | [Live](https://platewise-rag.vercel.app) · [Repo](https://github.com/knowprasad/platewise-rag) |
-| **YourTomo** | Open-source **GitHub Action** — a pixel cat on your profile that reacts to real activity (TypeScript · Bun) | TypeScript · Bun · GitHub Actions | [Repo](https://github.com/knowprasad/YourTomo) |
-| **Blood Donation** | Real-time MERN platform connecting blood banks, donors & patients — role-based dashboards, **Socket.IO** live updates | Express · MongoDB · React · Socket.IO · JWT | [Repo](https://github.com/knowprasad/blooddonation) |
-| **First_Agentic_AI** | **Agentic AI** research agent — **LangChain** + **Gemini** tool-calling with live web search for multi-hop questions | Python · LangChain · Gemini API | [Repo](https://github.com/knowprasad/First_Agentic_AI) |
-
-
-<img src="https://img.shields.io/badge/-Open_Source_Highlights-6d28d9?style=flat-square&logoColor=white" height="30"/>
 
 <p align="center">
-  <a href="https://github.com/search?q=org:kestra-io+author:knowprasad+is:pr+is:merged&type=pullrequests"><img src="https://img.shields.io/badge/18%20PRs%20MERGED-KESTRA-1F232C?style=for-the-badge&logo=github&logoColor=200062&labelColor=CDC5FF" alt="Kestra 18 PRs Merged"></a>
-  <a href="https://github.com/sympy/sympy/pulls?q=is:pr+author:knowprasad+is:merged"><img src="https://img.shields.io/badge/SymPy-5%20PRs%20Merged-3B5526?style=for-the-badge&logo=sympy&logoColor=white" alt="SymPy 5 PRs Merged"></a>
-  <a href="https://github.com/open-telemetry/opentelemetry-python/pulls?q=is:pr+author:knowprasad+is:merged"><img src="https://img.shields.io/badge/OpenTelemetry-Merged-4053D6?style=for-the-badge&logo=opentelemetry&logoColor=white" alt="OpenTelemetry Merged"></a>
-  <a href="https://github.com/metabrainz/picard/pulls?q=is:pr+author:knowprasad+is:merged"><img src="https://img.shields.io/badge/MetaBrainz-Merged-EB743B?style=for-the-badge&logo=musicbrainz&logoColor=white" alt="MetaBrainz Merged"></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/knowprasad/knowprasad/output/dist/neko-care.svg?v=1">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/knowprasad/knowprasad/output/dist/neko-care-light.svg?v=1">
+    <img alt="Neko care telemetry — mood hearts, treats, active hat, and last visitor" src="https://raw.githubusercontent.com/knowprasad/knowprasad/output/dist/neko-care-light.svg?v=1" width="100%">
+  </picture>
 </p>
 
-| Organization / Project | Domain & Focus | Merged PRs | Highlights |
+<p align="center">
+  <a href="https://github.com/knowprasad/knowprasad/issues/new?title=neko%3A+pet&body=Click+%22Create%22+below+to+pet+neko.+No+edits+needed.">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-pet-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-pet-light.svg">
+      <img alt="Pet Neko" src="./assets/btn-pet-light.svg" height="34">
+    </picture>
+  </a>&nbsp;
+  <a href="https://github.com/knowprasad/knowprasad/issues/new?title=neko%3A+feed+taiyaki&body=Click+%22Create%22+below+to+toss+neko+a+warm+taiyaki.">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-fish-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-fish-light.svg">
+      <img alt="Feed Taiyaki" src="./assets/btn-fish-light.svg" height="34">
+    </picture>
+  </a>&nbsp;
+  <a href="https://github.com/knowprasad/knowprasad/issues/new?title=neko%3A+feed+matcha&body=Click+%22Create%22+below+to+pour+neko+a+cup+of+matcha.">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-matcha-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-matcha-light.svg">
+      <img alt="Pour Matcha" src="./assets/btn-matcha-light.svg" height="34">
+    </picture>
+  </a>&nbsp;
+  <a href="https://github.com/knowprasad/knowprasad/issues/new?title=neko%3A+play+yarn&body=Click+%22Create%22+below+to+toss+neko+a+ball+of+yarn.">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-yarn-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-yarn-light.svg">
+      <img alt="Toss Yarn" src="./assets/btn-yarn-light.svg" height="34">
+    </picture>
+  </a>&nbsp;
+  <a href="https://github.com/knowprasad/knowprasad/issues/new?title=neko%3A+hat+cycle&body=Click+%22Create%22+to+cycle+neko%27s+hat+(or+edit+the+title+to+neko%3A+hat+beanie%2Fparty%2Fcrown%2Fheadphones%2Fwitch%2Fnightcap%2Fnone).">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-hat-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-hat-light.svg">
+      <img alt="Swap Hat" src="./assets/btn-hat-light.svg" height="34">
+    </picture>
+  </a>
+</p>
+
+<details>
+<summary>Neko's Field Guide — moods, accessories &amp; how the buttons work</summary>
+<br>
+
+**Moods (computed against my 365-day commit baseline):**
+- **Napping** *(indigo)* — quiet streak of 4+ days; sleeps right away with floating `z`s.
+- **Daydreaming** *(violet)* — 2–3 quiet days; drifts slowly across the card.
+- **Curious** *(blue)* — light commit day below my median; sweeps an optical magnifying glass over my name.
+- **Focused** *(teal)* — steady day at or above my median; pen-writes my name in ink.
+- **Thrilled** *(pink)* — top 10% commit day of the year; four-hop squash-and-stretch entrance.
+
+**Accessories:** Neko picks up seasonal and activity props automatically — reading glasses after PR reviews, a party hat when a new repo lands, a pencil behind the ear on busy stretches, plus winter scarf, beanie, nightcap, and Halloween witch hat. Visitors can also dress neko in extra hats (including `crown` and `headphones`) using **Swap Hat**.
+
+**Interactive care:** Each button opens a pre-filled GitHub issue. Submitting it triggers a GitHub Action that updates neko's state, re-renders the SVGs, replies in character, and closes the issue in ~15–20 seconds — no external servers involved.
+
+</details>
+
+<br>
+
+I am an IT undergraduate at **ABV-IIITM Gwalior**, a C++ competitive programmer, and an engineer who builds AI systems, full-stack web applications, and small zero-dependency developer tools. Lately I spend most of my time on hybrid retrieval pipelines, browser and OS utilities, and upstream open-source work — **39 merged PRs** across Kestra, SymPy, OpenTelemetry, OpenSSF, MetaBrainz Picard, and CCExtractor. Currently open to **SDE and AI engineering internships**.
+
+<br>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/div-work-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/div-work-light.svg">
+    <img alt="Selected Work" src="./assets/div-work-light.svg" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/knowprasad/YourTomo" title="YourTomo — Animated GitHub Activity Cat">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-yourtomo-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-yourtomo-light.svg">
+      <img alt="YourTomo — Animated pixel and Mochi cat state machine rendered from real GitHub activity" src="./assets/card-yourtomo-light.svg" width="49%">
+    </picture>
+  </a>&nbsp;<a href="https://platewise-rag.vercel.app" title="PlateWise 2.0 — Live Hybrid Agentic RAG SaaS">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-platewise-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-platewise-light.svg">
+      <img alt="PlateWise 2.0 — Multi-tenant Hybrid Agentic RAG with pgvector and BM25 RRF" src="./assets/card-platewise-light.svg" width="49%">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/knowprasad/dia-hibernate" title="Dia Hibernate — Manifest V3 Tab & Profile Hibernator">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-dia-hibernate-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-dia-hibernate-light.svg">
+      <img alt="Dia Hibernate — Space-aware tab and hidden-profile extension hibernator" src="./assets/card-dia-hibernate-light.svg" width="49%">
+    </picture>
+  </a>&nbsp;<a href="https://github.com/knowprasad/hotspot-data-saver" title="HotspotDataSaver — Windows Firewall Metered Data Switcher">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-hotspot-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-hotspot-light.svg">
+      <img alt="HotspotDataSaver — Native Windows Firewall and Task Scheduler metered data saver" src="./assets/card-hotspot-light.svg" width="49%">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <samp>
+    PlateWise 2.0: <a href="https://platewise-rag.vercel.app">live app</a> &middot; <a href="https://github.com/knowprasad/platewise-rag">source</a>
+  </samp>
+</p>
+
+**More shipped tools:**
+- **[iiitm-autologin](https://github.com/knowprasad/iiitm-autologin)** — Silent campus captive-portal auto-login for ABV-IIITM Gwalior across Windows, macOS, and Linux.
+- **[Blood Donation](https://github.com/knowprasad/blooddonation)** — Real-time MERN coordination platform for blood banks, donors, and patients with Socket.IO live inventory updates.
+- **[First_Agentic_AI](https://github.com/knowprasad/First_Agentic_AI)** — Multi-hop LangChain + Gemini research agent with live web tool-calling.
+
+<br>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/div-oss-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/div-oss-light.svg">
+    <img alt="Open Source" src="./assets/div-oss-light.svg" width="100%">
+  </picture>
+</p>
+
+| Organization | Focus Area | Merged | Notable PRs |
 |---|---|:---:|---|
-| **[Kestra](https://github.com/kestra-io)** | Event-driven orchestration, distributed execution, cloud & database sentinels | **18** | Sidebar environment tooltip ([#23151](https://github.com/kestra-io/kestra/pull/23151)), Core UI design system migrations ([#22430](https://github.com/kestra-io/kestra/pull/22430), [#22321](https://github.com/kestra-io/kestra/pull/22321)), PWA install test suite ([#22859](https://github.com/kestra-io/kestra/pull/22859)), migration test suite ([#61](https://github.com/kestra-io/kestra2-flow-migration/pull/61)), AWS SQS consume fix ([#860](https://github.com/kestra-io/plugin-aws/pull/860)), NATS KV conditional revision ([#193](https://github.com/kestra-io/plugin-nats/pull/193)), and 10 production sentinels (AWS ECR [#5016](https://github.com/kestra-io/blueprints/pull/5016), [#5034](https://github.com/kestra-io/blueprints/pull/5034), ClickHouse, MySQL, PostgreSQL, Sentry, Cloudflare R2, Neon, Supabase) |
-| **[SymPy](https://github.com/sympy/sympy)** | Core scientific Python library for symbolic mathematics & computer algebra | **5** | Solvers non-finite factor rejection ([#30775](https://github.com/sympy/sympy/pull/30775)), 3D Geometry plane-distance formulas ([#30827](https://github.com/sympy/sympy/pull/30827), [#30779](https://github.com/sympy/sympy/pull/30779)), Moore-Penrose pseudoinverse vector rank decomposition ([#30780](https://github.com/sympy/sympy/pull/30780)), and complex assumptions logic ([#30808](https://github.com/sympy/sympy/pull/30808)) |
-| **[OpenTelemetry](https://github.com/open-telemetry/opentelemetry-python)** | CNCF industry standard observability & distributed tracing framework | **1** | Prometheus exporter unit annotation stripping regex fix ([#5798](https://github.com/open-telemetry/opentelemetry-python/pull/5798)) |
-| **[MetaBrainz Picard](https://github.com/metabrainz/picard)** | Cross-platform audio tagging application and MusicBrainz metadata platform | **2** | Setup wizard UI checkbox text truncation fix ([#3536](https://github.com/metabrainz/picard/pull/3536)) and ISRC normalization support ([#3532](https://github.com/metabrainz/picard/pull/3532)) |
+| **[Kestra](https://github.com/kestra-io)** | Orchestration UI, Java plugins, migration tests, cloud & DB blueprints | **20** | MondayClient HTTP retry ([#51](https://github.com/kestra-io/plugin-monday/pull/51)), ZhiPuAI timeout ([#628](https://github.com/kestra-io/plugin-ai/pull/628)), AWS SQS poll guard ([#860](https://github.com/kestra-io/plugin-aws/pull/860)), NATS KV revision ([#193](https://github.com/kestra-io/plugin-nats/pull/193)), Core UI refactors & tests ([#23151](https://github.com/kestra-io/kestra/pull/23151), [#22859](https://github.com/kestra-io/kestra/pull/22859)) |
+| **[SymPy](https://github.com/sympy/sympy)** | Symbolic math, 3D geometry, solvers, matrices & printing | **6** | Parenthesizing `Not` printing ([#30982](https://github.com/sympy/sympy/pull/30982)), `Plane.distance` symbolic formulas ([#30827](https://github.com/sympy/sympy/pull/30827)), `fuzzy_or` assumptions ([#30808](https://github.com/sympy/sympy/pull/30808)), vector pseudoinverse ([#30780](https://github.com/sympy/sympy/pull/30780)) |
+| **[OpenTelemetry](https://github.com/open-telemetry/opentelemetry-python)** | CNCF Python SDK & Prometheus metrics exporter | **4** | `Resource.__hash__` caching ([#6003](https://github.com/open-telemetry/opentelemetry-python/pull/6003)), percent unit normalization ([#5899](https://github.com/open-telemetry/opentelemetry-python/pull/5899)), inline SDK types ([#5799](https://github.com/open-telemetry/opentelemetry-python/pull/5799)), regex fix ([#5798](https://github.com/open-telemetry/opentelemetry-python/pull/5798)) |
+| **[OpenSSF cve-bin-tool](https://github.com/ossf/cve-bin-tool)** | Binary vulnerability scanner parsers | **4** | `PeParser` empty fields ([#6393](https://github.com/ossf/cve-bin-tool/pull/6393)), `OpkgParser` CPE validation ([#6336](https://github.com/ossf/cve-bin-tool/pull/6336)), `EnvParser` malformed lines ([#6326](https://github.com/ossf/cve-bin-tool/pull/6326)), `JavaParser` XML guards ([#6281](https://github.com/ossf/cve-bin-tool/pull/6281)) |
+| **[MetaBrainz Picard](https://github.com/metabrainz/picard)** | Cross-platform Qt audio tagger & metadata engine | **4** | Script editor tooltip boundary ([#3578](https://github.com/metabrainz/picard/pull/3578)), album filter isolation ([#3572](https://github.com/metabrainz/picard/pull/3572)), wizard truncation ([#3536](https://github.com/metabrainz/picard/pull/3536)), `format_isrc` normalization ([#3532](https://github.com/metabrainz/picard/pull/3532)) |
+| **[CCExtractor](https://github.com/CCExtractor/sample-platform)** | Sample & CI verification platform | **1** | Defensive type guards & `None` handling in `is_valid_signature` ([#1245](https://github.com/CCExtractor/sample-platform/pull/1245)) |
 
-<img src="https://img.shields.io/badge/-By_the_Numbers-6d28d9?style=flat-square&logoColor=white" height="30"/>
+<details>
+<summary>Full 39-PR Ledger (all merged upstream)</summary>
+<br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/knowprasad/knowprasad/main/dist/langs.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/knowprasad/knowprasad/main/dist/langs-light.svg">
-  <img alt="languages across my public repos - generated from the GitHub API by my own Action" src="https://raw.githubusercontent.com/knowprasad/knowprasad/main/dist/langs.svg">
-</picture>
+**Kestra (20)**
+- [kestra-io/plugin-monday#51](https://github.com/kestra-io/plugin-monday/pull/51) — feat(client): use HttpConfiguration retry policy in MondayClient
+- [kestra-io/plugin-ai#628](https://github.com/kestra-io/plugin-ai/pull/628) — fix(provider): apply task timeout to ZhiPuAI chat model
+- [kestra-io/kestra#23151](https://github.com/kestra-io/kestra/pull/23151) — fix(ui): wrap sidebar environment badge in KsTooltip to show full name
+- [kestra-io/kestra#22859](https://github.com/kestra-io/kestra/pull/22859) — test(ui): add unit tests for PwaInstallPrompt
+- [kestra-io/blueprints#5034](https://github.com/kestra-io/blueprints/pull/5034) — fix(blueprints): check LifecyclePolicyNotFoundException in ECR verification step
+- [kestra-io/blueprints#5016](https://github.com/kestra-io/blueprints/pull/5016) — feat(blueprints): add AWS ECR lifecycle policy governance sentinel
+- [kestra-io/kestra#22430](https://github.com/kestra-io/kestra/pull/22430) — refactor(ui): replace Bootstrap utility classes in TaskRunLine.vue (#21015)
+- [kestra-io/kestra#22321](https://github.com/kestra-io/kestra/pull/22321) — refactor(ui): replace Bootstrap utility classes in KeyShortcuts.vue
+- [kestra-io/kestra2-flow-migration#61](https://github.com/kestra-io/kestra2-flow-migration/pull/61) — fix(tests): warn when test suites fixture or assert on ForEach tasks (#55)
+- [kestra-io/blueprints#4842](https://github.com/kestra-io/blueprints/pull/4842) — feat(blueprints): add ClickHouse asynchronous insert buffer queue and backpressure sentinel
+- [kestra-io/blueprints#4899](https://github.com/kestra-io/blueprints/pull/4899) — feat(blueprints): add MySQL temporary table disk spill and buffer sizing advisor
+- [kestra-io/plugin-scripts#477](https://github.com/kestra-io/plugin-scripts/pull/477) — fix(zx): print command stdout in Script and Commands examples
+- [kestra-io/plugin-aws#860](https://github.com/kestra-io/plugin-aws/pull/860) — fix(sqs): prevent premature termination on initial empty poll when maxDuration is set
+- [kestra-io/blueprints#4821](https://github.com/kestra-io/blueprints/pull/4821) — feat(blueprints): add PostgreSQL unused index bloat and storage reclamation guard
+- [kestra-io/plugin-nats#193](https://github.com/kestra-io/plugin-nats/pull/193) — feat(kv): add optional expectedRevision for conditional writes and deletes
+- [kestra-io/blueprints#4792](https://github.com/kestra-io/blueprints/pull/4792) — feat(blueprints): add PostgreSQL pg_stat_statements query performance and cache efficiency guard
+- [kestra-io/blueprints#4623](https://github.com/kestra-io/blueprints/pull/4623) — feat(blueprints): add Sentry Bad Release Automated Rollback Gate
+- [kestra-io/blueprints#4317](https://github.com/kestra-io/blueprints/pull/4317) — feat(blueprints): add Cloudflare R2 Lifecycle Compaction And Cost Guard
+- [kestra-io/blueprints#3430](https://github.com/kestra-io/blueprints/pull/3430) — feat(blueprints): add Supabase Database Health and Storage Quota Sentinel
+- [kestra-io/blueprints#3431](https://github.com/kestra-io/blueprints/pull/3431) — feat(blueprints): add Neon Branch Lifecycle And Compute Sentinel
 
-<table><tr>
-<td width="50%">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/knowprasad/knowprasad/main/profile-summary-card-output/github_dark/3-stats.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/knowprasad/knowprasad/main/profile-summary-card-output/default/3-stats.svg">
-  <img alt="github stats - stars, commits, PRs, issues" src="https://raw.githubusercontent.com/knowprasad/knowprasad/main/profile-summary-card-output/github_dark/3-stats.svg" width="100%">
-</picture>
-</td>
-<td width="50%">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/knowprasad/knowprasad/main/profile-summary-card-output/github_dark/4-productive-time.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/knowprasad/knowprasad/main/profile-summary-card-output/default/4-productive-time.svg">
-  <img alt="productive time - commits by hour of day (IST)" src="https://raw.githubusercontent.com/knowprasad/knowprasad/main/profile-summary-card-output/github_dark/4-productive-time.svg" width="100%">
-</picture>
-</td>
-</tr></table>
+**SymPy (6)**
+- [sympy/sympy#30982](https://github.com/sympy/sympy/pull/30982) — printing: parenthesize Relational and Contains in Not for LaTeX, pretty, and MathML
+- [sympy/sympy#30827](https://github.com/sympy/sympy/pull/30827) — geometry: direct symbolic formulas for Plane.distance
+- [sympy/sympy#30808](https://github.com/sympy/sympy/pull/30808) — assumptions: use fuzzy_or in Mul._eval_real_imag
+- [sympy/sympy#30780](https://github.com/sympy/sympy/pull/30780) — matrices: use _pinv_full_rank directly for vectors in _pinv_rank_decomposition
+- [sympy/sympy#30779](https://github.com/sympy/sympy/pull/30779) — geometry: fix Plane.distance() for parallel Segment3D and Ray3D
+- [sympy/sympy#30775](https://github.com/sympy/sympy/pull/30775) — solvers: reject non-finite factor solutions in solve for Mul expressions
 
-<img src="https://img.shields.io/badge/-Quote-6d28d9?style=flat-square&logoColor=white" height="30"/>
+**OpenTelemetry (4)**
+- [open-telemetry/opentelemetry-python#6003](https://github.com/open-telemetry/opentelemetry-python/pull/6003) — perf(sdk): cache Resource.__hash__
+- [open-telemetry/opentelemetry-python#5899](https://github.com/open-telemetry/opentelemetry-python/pull/5899) — fix(prometheus-exporter): correctly normalize percent ratio units in map_unit
+- [open-telemetry/opentelemetry-python#5799](https://github.com/open-telemetry/opentelemetry-python/pull/5799) — opentelemetry-sdk: inline util type annotations and delete stale .pyi stub
+- [open-telemetry/opentelemetry-python#5798](https://github.com/open-telemetry/opentelemetry-python/pull/5798) — Fix greedy regex in Prometheus exporter unit annotation stripping
 
-> *A quote that changes with every blink — because code is also a little bit poetry.*
+**OpenSSF cve-bin-tool (4)**
+- [ossf/cve-bin-tool#6393](https://github.com/ossf/cve-bin-tool/pull/6393) — fix(parser): skip empty PE version fields in PeParser
+- [ossf/cve-bin-tool#6336](https://github.com/ossf/cve-bin-tool/pull/6336) — fix(parser): validate CPE-ID before decoding in OpkgParser
+- [ossf/cve-bin-tool#6326](https://github.com/ossf/cve-bin-tool/pull/6326) — fix(parser): ignore malformed CVE_BIN_TOOL_* lines in EnvParser
+- [ossf/cve-bin-tool#6281](https://github.com/ossf/cve-bin-tool/pull/6281) — fix(parser): guard missing XML elements in JavaParser (#4453)
+
+**MetaBrainz Picard (4)**
+- [metabrainz/picard#3578](https://github.com/metabrainz/picard/pull/3578) — PICARD-3554: Fix corrupted tooltip on variable boundary in script editor
+- [metabrainz/picard#3572](https://github.com/metabrainz/picard/pull/3572) — PICARD-3532: Avoid text filter matching when only album status filters are active
+- [metabrainz/picard#3536](https://github.com/metabrainz/picard/pull/3536) — PICARD-3477: Fix setup wizard checkbox description text truncation
+- [metabrainz/picard#3532](https://github.com/metabrainz/picard/pull/3532) — PICARD-3526: Support normalization in format_isrc
+
+**CCExtractor (1)**
+- [CCExtractor/sample-platform#1245](https://github.com/CCExtractor/sample-platform/pull/1245) — [FIX] Add defensive type guards and None handling to is_valid_signature
+
+</details>
+
+<br>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=18&duration=3400&pause=2600&color=A78BFA&center=true&vCenter=true&repeat=true&width=860&lines=%22The+quieter+you+become%2C+the+more+you+can+hear+the+compile+errors.%22;%22Good+code+is+self-documenting+%E2%80%94+great+code+is+self-explaining.%22;%22Simplicity+is+the+ultimate+sophistication+in+engineering.%22;%22Every+bug+is+a+conversation+with+your+future+self.%22;%22You+can%27t+RAG+your+way+out+of+a+badly+designed+system.%22" alt="rotating quote" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/div-stack-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/div-stack-light.svg">
+    <img alt="Core Stack" src="./assets/div-stack-light.svg" width="100%">
+  </picture>
 </p>
 
-<img src="https://img.shields.io/badge/-Contact-6d28d9?style=flat-square&logoColor=white" height="30"/>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
+    <img alt="Core Stack — Languages, AI and RAG, Full-Stack, Systems and Infra" src="./assets/stack-light.svg" width="100%">
+  </picture>
+</p>
 
-- **LinkedIn:** [linkedin.com/in/knowprasad](https://linkedin.com/in/knowprasad)
-- **X:** [@knowprasad](https://x.com/knowprasad)
-- **Email:** prsdx.dev@gmail.com
-- **Codeforces:** [codeforces.com/profile/prsdx](https://codeforces.com/profile/prsdx)
+<details>
+<summary>Full toolkit &amp; secondary libraries</summary>
+<br>
 
-> *"The quieter you become, the more you can hear the compilation errors."*
+- **AI & Scientific:** Hugging Face, sentence-transformers, scikit-learn, pandas, NumPy, SymPy
+- **Backend & Auth:** SQLAlchemy, Uvicorn, Express, httpx, JWT, bcrypt, pytest
+- **Frontend & Browser:** shadcn/ui, React Router, Axios, PWA, IndexedDB, Chrome Manifest V3 APIs
+- **Data & Deployment:** Supabase, MongoDB, Vercel, Railway, PowerShell, Windows Firewall
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/knowprasad/knowprasad/main/dist/isocat.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/knowprasad/knowprasad/main/dist/isocat-light.svg">
-  <img alt="my real contribution year as an isometric city with a kitty hopping along the weekly peaks - regenerated every 6h" src="https://raw.githubusercontent.com/knowprasad/knowprasad/main/dist/isocat.svg" width="100%">
-</picture>
+</details>
 
-*the cat above is **neko** — both visuals are powered by [YourTomo](https://github.com/knowprasad/YourTomo), a zero-dependency state machine I built that renders my real activity to animated SVG every 6h. if neko is grumpy, that is on me.*
+<br>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/div-activity-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/div-activity-light.svg">
+    <img alt="Live Activity" src="./assets/div-activity-light.svg" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/knowprasad/knowprasad/output/dist/isocat.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/knowprasad/knowprasad/output/dist/isocat-light.svg">
+    <img alt="Contribution year rendered as an isometric Mochi city with a hopping kitty" src="https://raw.githubusercontent.com/knowprasad/knowprasad/output/dist/isocat-light.svg" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/knowprasad/knowprasad/output/dist/langs.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/knowprasad/knowprasad/output/dist/langs-light.svg">
+    <img alt="Public repository language breakdown in Mochi palette" src="https://raw.githubusercontent.com/knowprasad/knowprasad/output/dist/langs-light.svg" width="520">
+  </picture>
+</p>
+
+<br>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/div-playground-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/div-playground-light.svg">
+    <img alt="Playground" src="./assets/div-playground-light.svg" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <sub>Pick a souvenir below to place your handle (and an optional one-line guestbook note) on neko's studio shelf.</sub>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/knowprasad/knowprasad/output/dist/neko-shelf.svg?v=1">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/knowprasad/knowprasad/output/dist/neko-shelf-light.svg?v=1">
+    <img alt="Neko's visitor stamp shelf — 12 most recent souvenirs left by visitors" src="https://raw.githubusercontent.com/knowprasad/knowprasad/output/dist/neko-shelf-light.svg?v=1" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/knowprasad/knowprasad/issues/new?title=stamp%3A+coffee&body=%3C%21--+Optional+one-line+note+for+the+guestbook+(max+60+chars%2C+no+links)+--%3E%0A">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/stamp-coffee-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/stamp-coffee-light.svg">
+      <img alt="Leave Coffee stamp" src="./assets/stamp-coffee-light.svg" height="32">
+    </picture>
+  </a>&nbsp;
+  <a href="https://github.com/knowprasad/knowprasad/issues/new?title=stamp%3A+ramen&body=%3C%21--+Optional+one-line+note+for+the+guestbook+(max+60+chars%2C+no+links)+--%3E%0A">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/stamp-ramen-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/stamp-ramen-light.svg">
+      <img alt="Leave Ramen stamp" src="./assets/stamp-ramen-light.svg" height="32">
+    </picture>
+  </a>&nbsp;
+  <a href="https://github.com/knowprasad/knowprasad/issues/new?title=stamp%3A+monstera&body=%3C%21--+Optional+one-line+note+for+the+guestbook+(max+60+chars%2C+no+links)+--%3E%0A">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/stamp-monstera-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/stamp-monstera-light.svg">
+      <img alt="Leave Monstera stamp" src="./assets/stamp-monstera-light.svg" height="32">
+    </picture>
+  </a>&nbsp;
+  <a href="https://github.com/knowprasad/knowprasad/issues/new?title=stamp%3A+handheld&body=%3C%21--+Optional+one-line+note+for+the+guestbook+(max+60+chars%2C+no+links)+--%3E%0A">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/stamp-handheld-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/stamp-handheld-light.svg">
+      <img alt="Leave Handheld stamp" src="./assets/stamp-handheld-light.svg" height="32">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/knowprasad/knowprasad/issues/new?title=stamp%3A+vinyl&body=%3C%21--+Optional+one-line+note+for+the+guestbook+(max+60+chars%2C+no+links)+--%3E%0A">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/stamp-vinyl-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/stamp-vinyl-light.svg">
+      <img alt="Leave Vinyl stamp" src="./assets/stamp-vinyl-light.svg" height="32">
+    </picture>
+  </a>&nbsp;
+  <a href="https://github.com/knowprasad/knowprasad/issues/new?title=stamp%3A+star&body=%3C%21--+Optional+one-line+note+for+the+guestbook+(max+60+chars%2C+no+links)+--%3E%0A">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/stamp-star-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/stamp-star-light.svg">
+      <img alt="Leave Star stamp" src="./assets/stamp-star-light.svg" height="32">
+    </picture>
+  </a>&nbsp;
+  <a href="https://github.com/knowprasad/knowprasad/issues/new?title=stamp%3A+duck&body=%3C%21--+Optional+one-line+note+for+the+guestbook+(max+60+chars%2C+no+links)+--%3E%0A">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/stamp-duck-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/stamp-duck-light.svg">
+      <img alt="Leave Duck stamp" src="./assets/stamp-duck-light.svg" height="32">
+    </picture>
+  </a>&nbsp;
+  <a href="https://github.com/knowprasad/knowprasad/issues/new?title=stamp%3A+paperclip&body=%3C%21--+Optional+one-line+note+for+the+guestbook+(max+60+chars%2C+no+links)+--%3E%0A">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/stamp-paperclip-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/stamp-paperclip-light.svg">
+      <img alt="Leave Paperclip stamp" src="./assets/stamp-paperclip-light.svg" height="32">
+    </picture>
+  </a>
+</p>
+
+<details>
+<summary>Guestbook Notes &amp; Connect-4 vs. Neko</summary>
+<br>
+
+#### Visitor Guestbook
+
+<!-- STAMP-LOG:START -->
+| Visitor | Souvenir | Note | Date |
+| :--- | :--- | :--- | :--- |
+| `@knowprasad` | Coffee | Welcome to my corner — leave a souvenir on neko's shelf! | 2026-12-23 |
+<!-- STAMP-LOG:END -->
+
+<br>
+
+#### Communal Connect-4 vs. Neko
+
+<p align="center">
+  <sub>Team Humans plays gold, Neko plays blush. Drop a piece in any column — Neko answers right back.</sub>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/knowprasad/knowprasad/output/dist/connect4.svg?v=1">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/knowprasad/knowprasad/output/dist/connect4-light.svg?v=1">
+    <img alt="Communal Connect-4 board — Team Humans vs Neko" src="https://raw.githubusercontent.com/knowprasad/knowprasad/output/dist/connect4-light.svg?v=1" width="560">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/knowprasad/knowprasad/issues/new?title=play%3A+col+1&body=Click+%22Create%22+below+to+drop+a+piece+in+column+1.">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/c4-1-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/c4-1-light.svg">
+      <img alt="Drop in column 1" src="./assets/c4-1-light.svg" height="30">
+    </picture>
+  </a>&nbsp;
+  <a href="https://github.com/knowprasad/knowprasad/issues/new?title=play%3A+col+2&body=Click+%22Create%22+below+to+drop+a+piece+in+column+2.">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/c4-2-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/c4-2-light.svg">
+      <img alt="Drop in column 2" src="./assets/c4-2-light.svg" height="30">
+    </picture>
+  </a>&nbsp;
+  <a href="https://github.com/knowprasad/knowprasad/issues/new?title=play%3A+col+3&body=Click+%22Create%22+below+to+drop+a+piece+in+column+3.">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/c4-3-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/c4-3-light.svg">
+      <img alt="Drop in column 3" src="./assets/c4-3-light.svg" height="30">
+    </picture>
+  </a>&nbsp;
+  <a href="https://github.com/knowprasad/knowprasad/issues/new?title=play%3A+col+4&body=Click+%22Create%22+below+to+drop+a+piece+in+column+4.">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/c4-4-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/c4-4-light.svg">
+      <img alt="Drop in column 4" src="./assets/c4-4-light.svg" height="30">
+    </picture>
+  </a>&nbsp;
+  <a href="https://github.com/knowprasad/knowprasad/issues/new?title=play%3A+col+5&body=Click+%22Create%22+below+to+drop+a+piece+in+column+5.">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/c4-5-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/c4-5-light.svg">
+      <img alt="Drop in column 5" src="./assets/c4-5-light.svg" height="30">
+    </picture>
+  </a>&nbsp;
+  <a href="https://github.com/knowprasad/knowprasad/issues/new?title=play%3A+col+6&body=Click+%22Create%22+below+to+drop+a+piece+in+column+6.">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/c4-6-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/c4-6-light.svg">
+      <img alt="Drop in column 6" src="./assets/c4-6-light.svg" height="30">
+    </picture>
+  </a>&nbsp;
+  <a href="https://github.com/knowprasad/knowprasad/issues/new?title=play%3A+col+7&body=Click+%22Create%22+below+to+drop+a+piece+in+column+7.">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/c4-7-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/c4-7-light.svg">
+      <img alt="Drop in column 7" src="./assets/c4-7-light.svg" height="30">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <samp>
+    <a href="https://github.com/knowprasad/knowprasad/issues/new?title=play%3A+reset&body=Click+%22Create%22+below+to+reset+the+Connect-4+board.">reset board</a>
+  </samp>
+</p>
+
+</details>
+<!-- NEKO-INTERACT:END -->
+
+<br>
+
+<p align="center">
+  <samp>
+    neko &amp; live activity powered by <a href="https://github.com/knowprasad/YourTomo">YourTomo</a> &middot; visual language inspired by <a href="https://github.com/sohamd22/mochi-github">mochi-github</a> &middot; refreshed every 6h
+  </samp>
+</p>
