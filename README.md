@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <samp><a href="https://www.linkedin.com/in/knowprasad">linkedin</a> &middot; <a href="https://x.com/knowprasad">x</a> &middot; <a href="mailto:prsdx.dev@gmail.com">email</a> &middot; <a href="https://codeforces.com/profile/prsdx">codeforces</a> &middot; <a href="https://github.com/knowprasad/YourTomo">yourtomo</a></samp>
+  <samp><a href="https://drive.google.com/file/d/1REYzwpJt6balsEJT7SCILcbMif1Xoz6i/view?usp=sharing">resume</a> &middot; <a href="https://www.linkedin.com/in/knowprasad">linkedin</a> &middot; <a href="https://x.com/knowprasad">x</a> &middot; <a href="mailto:prsdx.dev@gmail.com">email</a> &middot; <a href="https://codeforces.com/profile/prsdx">codeforces</a> &middot; <a href="https://github.com/knowprasad/YourTomo">yourtomo</a></samp>
 </p>
 
 <br>
@@ -30,7 +30,7 @@ Hi, I'm Shubham — **IT '29** at **ABV-IIITM Gwalior** (Class of 2029), buildin
 </p>
 
 <p align="center">
-  <samp>YourTomo (<a href="https://github.com/knowprasad/YourTomo">TypeScript · Bun</a>) &middot; PlateWise 2.0 (<a href="https://platewise-rag.vercel.app">live</a> · <a href="https://github.com/knowprasad/platewise-rag">FastAPI · pgvector</a> · <a href="https://github.com/knowprasad/platewise-rag/blob/main/eval/agentic_upgrade_results.md">evals</a>) &middot; Mera Elaka (<a href="https://merailaka.vercel.app">live</a> · <a href="https://github.com/LionStone-1/merailaka">Next.js · PostGIS</a> · co-built) &middot; Dia Hibernate (<a href="https://github.com/knowprasad/dia-hibernate">Manifest V3</a>)</samp>
+  <samp>YourTomo (<a href="https://github.com/knowprasad/YourTomo">TypeScript&nbsp;&middot;&nbsp;Bun</a>) &middot; PlateWise 2.0 (<a href="https://platewise-rag.vercel.app">live</a> &middot; <a href="https://github.com/knowprasad/platewise-rag">FastAPI&nbsp;&middot;&nbsp;pgvector</a> &middot; <a href="https://github.com/knowprasad/platewise-rag/blob/main/eval/agentic_upgrade_results.md">evals</a>)<br>Mera Elaka (<a href="https://merailaka.vercel.app">live</a> &middot; <a href="https://github.com/LionStone-1/merailaka">Next.js&nbsp;&middot;&nbsp;PostGIS</a> &middot; co-built) &middot; Dia Hibernate (<a href="https://github.com/knowprasad/dia-hibernate">Manifest&nbsp;V3</a>)</samp>
 </p>
 
 <br>
