@@ -1,6 +1,6 @@
 // Zero-dependency Mochi editorial static SVG asset generator for github.com/knowprasad.
 // Generates light & dark SVGs into ../assets/ matching YourTomo's exact Mochi palette,
-// softer wave-2 light paper grain, Hanken Grotesk typography, and paper-craft filters.
+// softer light paper grain, Hanken Grotesk typography, and paper-craft filters.
 // Run with Node 24+: `node scripts/build-assets.ts`
 
 import { existsSync, mkdirSync, readdirSync, readFileSync, unlinkSync, writeFileSync } from "node:fs";
@@ -23,7 +23,7 @@ interface MochiTheme {
     shadowOpacity: number;
 }
 
-// Exact Mochi palette with softened wave-2 light-mode grain for airy #ffffff harmony
+// Exact Mochi palette with softened light-mode grain for airy #ffffff harmony
 const THEMES: Record<ThemeName, MochiTheme> = {
     light: {
         bg: "#f5f2ec",
@@ -193,13 +193,14 @@ function svgDoc(w: number, h: number, label: string, defs: string, body: string,
 }
 
 // ---------------------------------------------------------------------------
-// 1. Selected Work Bento Cards (408 x 168, rx="14") — Warm Plain-English Copy
+// 1. Selected Work Bento Cards (408 x 168, rx="14") — Metrics + Click Badges
 // ---------------------------------------------------------------------------
 
 interface ProjectCardSpec {
     id: string;
     title: string;
     meta: string;
+    ctaLabel: string;
     desc1: string;
     desc2: string;
     tags: [string, string, string];
@@ -212,13 +213,13 @@ const PROJECT_CARDS: ProjectCardSpec[] = [
     {
         id: "yourtomo",
         title: "YourTomo",
-        meta: "19★ · GitHub Action",
+        meta: "20★ · GitHub Action",
+        ctaLabel: "Repo ↗",
         desc1: "A living cat for your GitHub profile that",
         desc2: "reacts to real commits as animated SVG.",
         tags: ["TypeScript", "Bun", "GitHub Actions"],
         accent: BLUSH,
         accentDeep: BLUSH_DEEP,
-        // Minimalist Mochi cat silhouette icon (20x20)
         icon: (ink, accent) =>
             `<path d="M4 9.5L4.8 4.2L8.4 6.8C9.4 6.5 10.6 6.5 11.6 6.8L15.2 4.2L16 9.5C16.8 11.2 16.4 14.8 13.8 15.8C12.2 16.4 7.8 16.4 6.2 15.8C3.6 14.8 3.2 11.2 4 9.5Z" fill="none" stroke="${ink}" stroke-width="1.5" stroke-linejoin="round"/>` +
             `<circle cx="7.8" cy="11.2" r="0.9" fill="${ink}"/>` +
@@ -230,13 +231,13 @@ const PROJECT_CARDS: ProjectCardSpec[] = [
     {
         id: "platewise",
         title: "PlateWise 2.0",
-        meta: "Live AI App",
-        desc1: "Upload PDFs, slides or docs and ask questions",
-        desc2: "for cited answers via hybrid vector search.",
+        meta: "94.2% hit rate · ~12ms cache",
+        ctaLabel: "Live App ↗",
+        desc1: "Multi-tenant Hybrid Agentic RAG over docs",
+        desc2: "with pgvector + BM25 RRF & eval suite.",
         tags: ["FastAPI", "React 19", "pgvector"],
         accent: LAVENDER,
         accentDeep: LAVENDER_DEEP,
-        // Stacked document + RAG sparkle icon
         icon: (ink, accent) =>
             `<rect x="4" y="3.5" width="10.5" height="13" rx="2.2" fill="none" stroke="${ink}" stroke-width="1.45"/>` +
             `<line x1="6.8" y1="7.5" x2="11.7" y2="7.5" stroke="${ink}" stroke-width="1.3" stroke-linecap="round"/>` +
@@ -247,13 +248,13 @@ const PROJECT_CARDS: ProjectCardSpec[] = [
     {
         id: "meraelaka",
         title: "Mera Elaka",
-        meta: "Live Civic App",
-        desc1: "Pin any ward or constituency to see reps,",
-        desc2: "public project spend, and draft RTIs.",
+        meta: "Co-built · Civic App",
+        ctaLabel: "Live App ↗",
+        desc1: "Co-built 6-city Civic Help routing, localized",
+        desc2: "UX & RTI flow on a Kaun.city-derived app.",
         tags: ["Next.js", "PostGIS", "Leaflet"],
         accent: GOLD,
         accentDeep: GOLD_DEEP,
-        // Map pin + civic pulse ring icon (20x20)
         icon: (ink, accent) =>
             `<path d="M10 3.2C6.9 3.2 4.6 5.5 4.6 8.5C4.6 12.4 10 16.8 10 16.8C10 16.8 15.4 12.4 15.4 8.5C15.4 5.5 13.1 3.2 10 3.2Z" fill="${accent}" fill-opacity="0.32" stroke="${ink}" stroke-width="1.45" stroke-linejoin="round"/>` +
             `<circle cx="10" cy="8.4" r="2.1" fill="none" stroke="${ink}" stroke-width="1.35"/>`,
@@ -261,13 +262,13 @@ const PROJECT_CARDS: ProjectCardSpec[] = [
     {
         id: "dia-hibernate",
         title: "Dia Hibernate",
-        meta: "Manifest V3",
-        desc1: "Sleeps idle tabs and hidden profiles in Dia",
-        desc2: "to save RAM and mobile data; ~50ms wake.",
+        meta: "2★ · Manifest V3",
+        ctaLabel: "Repo ↗",
+        desc1: "Sleeps idle tabs & hidden profiles in Dia;",
+        desc2: "saves 450–650 MB RAM with ~50ms wake.",
         tags: ["JavaScript", "Chrome APIs", "Zero-Dep"],
         accent: MATCHA,
         accentDeep: MATCHA_DEEP,
-        // Crescent moon + sleep Z icon
         icon: (ink, accent) =>
             `<path d="M13.8 12.6A5.6 5.6 0 0 1 7.4 6.2A5.6 5.6 0 1 0 13.8 12.6Z" fill="${accent}" fill-opacity="0.35" stroke="${ink}" stroke-width="1.45" stroke-linejoin="round"/>` +
             `<path d="M12.6 4.8H15.4L12.8 7.6H15.6" fill="none" stroke="${ink}" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>`,
@@ -282,6 +283,27 @@ function renderProjectCard(card: ProjectCardSpec, theme: ThemeName): string {
     const accentTagFill = mix(t.surface, card.accent, theme === "light" ? 0.34 : 0.16);
     const accentTagBorder = mix(t.border, card.accentDeep, theme === "light" ? 0.45 : 0.35);
     const chipInk = mix(t.ink, t.muted, 0.16);
+
+    // Assert description lines fit comfortably inside card width
+    for (const line of [card.desc1, card.desc2]) {
+        const lw = textWidthEm(line) * 13.0;
+        if (20 + lw > W - 18) {
+            throw new Error(`Project card ${card.id} line overflow: "${line}" (${Math.round(20 + lw)} > ${W - 18})`);
+        }
+    }
+
+    // Top-right explicit click affordance badge (Repo ↗ / Live App ↗)
+    const ctaFont = 10.6;
+    const ctaW = Math.round(textWidthEm(card.ctaLabel) * ctaFont + 16);
+    const ctaX = W - 18 - ctaW;
+    const ctaFill = mix(t.surface, card.accent, theme === "light" ? 0.18 : 0.1);
+    const ctaBorder = mix(t.border, card.accentDeep, theme === "light" ? 0.35 : 0.28);
+
+    // Verify title doesn't crowd the CTA pill
+    const titleEnd = 66 + textWidthEm(card.title) * 16.5;
+    if (titleEnd > ctaX - 10) {
+        throw new Error(`Project card ${card.id} title collides with CTA pill`);
+    }
 
     let chipX = 20;
     const chipsXml: string[] = [];
@@ -314,27 +336,27 @@ function renderProjectCard(card: ProjectCardSpec, theme: ThemeName): string {
         `<g transform="translate(28,28)">${card.icon(t.ink, card.accentDeep)}</g>` +
         `<text x="66" y="36" font-family="${FONT_STACK}" font-size="16.5" font-weight="650" letter-spacing="-0.02em" fill="${t.ink}">${escXml(card.title)}</text>` +
         `<text x="66" y="52.5" font-family="${FONT_STACK}" font-size="11.5" font-weight="500" fill="${t.muted}">${escXml(card.meta)}</text>` +
-        `<g transform="translate(${W - 34}, 24)" opacity="0.65">` +
-        `<path d="M2 10L10 2M10 2H4.2M10 2V7.8" fill="none" stroke="${t.muted}" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>` +
-        `</g>` +
-        `<text x="20" y="82" font-family="${FONT_STACK}" font-size="13.2" font-weight="400" fill="${t.muted}">${escXml(card.desc1)}</text>` +
-        `<text x="20" y="101.5" font-family="${FONT_STACK}" font-size="13.2" font-weight="400" fill="${t.muted}">${escXml(card.desc2)}</text>` +
+        `<rect x="${ctaX}" y="20" width="${ctaW}" height="21" rx="6.5" fill="${ctaFill}" stroke="${ctaBorder}" stroke-width="1"/>` +
+        `<text x="${n(ctaX + ctaW / 2)}" y="34" text-anchor="middle" font-family="${FONT_STACK}" font-size="${ctaFont}" font-weight="600" fill="${t.ink}">${escXml(card.ctaLabel)}</text>` +
+        `<text x="20" y="82" font-family="${FONT_STACK}" font-size="13" font-weight="400" fill="${t.muted}">${escXml(card.desc1)}</text>` +
+        `<text x="20" y="101.5" font-family="${FONT_STACK}" font-size="13" font-weight="400" fill="${t.muted}">${escXml(card.desc2)}</text>` +
         chipsXml.join("") +
         `<rect width="${W}" height="${H}" fill="#fff" filter="url(#grain)"/>` +
         `</g>` +
         `<rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="14" fill="none" stroke="${t.border}" stroke-width="1"/>`;
 
-    return svgDoc(W, H, `${card.title} — ${card.meta}`, defs, body);
+    return svgDoc(W, H, `${card.title} — ${card.meta} (${card.ctaLabel})`, defs, body);
 }
 
 // ---------------------------------------------------------------------------
-// 2. Mochi "Open-Source Notes" Summary Card (830 x 216, rx="14")
+// 2. Mochi "Open-Source Notes" Summary Card (830 x 240, rx="14")
 // ---------------------------------------------------------------------------
 
 interface OssRowSpec {
     org: string;
     summary: string;
     countLabel: string;
+    pillWidth: number;
     accent: string;
     accentDeep: string;
 }
@@ -342,36 +364,41 @@ interface OssRowSpec {
 const OSS_ROWS: OssRowSpec[] = [
     {
         org: "Kestra",
-        summary: "Java plugins, HTTP retries, Vue UI refactors & cloud blueprints",
-        countLabel: "20 PRs",
+        summary: "Java plugins, HTTP retries, Vue UI & cloud blueprints",
+        countLabel: "10 code + 10 yaml",
+        pillWidth: 112,
         accent: BLUSH,
         accentDeep: BLUSH_DEEP,
     },
     {
         org: "SymPy",
-        summary: "3D plane-distance math, solvers, matrices & expression printing",
+        summary: "3D plane-distance math, solvers, matrices & printing",
         countLabel: "6 PRs",
+        pillWidth: 64,
         accent: LAVENDER,
         accentDeep: LAVENDER_DEEP,
     },
     {
-        org: "OpenTelemetry",
-        summary: "Python SDK hash caching, Prometheus units & inline types",
-        countLabel: "4 PRs",
-        accent: MATCHA,
-        accentDeep: MATCHA_DEEP,
-    },
-    {
         org: "OpenSSF cve-bin-tool",
-        summary: "Defensive binary, XML, CPE & env parser hardening",
-        countLabel: "4 PRs",
+        summary: "Scanner state-mutation & binary/XML/CPE/env parsers",
+        countLabel: "5 PRs",
+        pillWidth: 64,
         accent: GOLD,
         accentDeep: GOLD_DEEP,
     },
     {
-        org: "MetaBrainz Picard",
-        summary: "Qt script editor tooltips, album filter fixes & ISRC formatting",
+        org: "OpenTelemetry",
+        summary: "Python SDK hash caching, Prometheus units & types",
         countLabel: "4 PRs",
+        pillWidth: 64,
+        accent: MATCHA,
+        accentDeep: MATCHA_DEEP,
+    },
+    {
+        org: "MetaBrainz Picard",
+        summary: "Qt script editor tooltips, album filters & ISRC",
+        countLabel: "4 PRs",
+        pillWidth: 64,
         accent: PLUM_SOFT,
         accentDeep: PLUM_DEEP,
     },
@@ -379,6 +406,7 @@ const OSS_ROWS: OssRowSpec[] = [
         org: "CCExtractor",
         summary: "Type guards and None-safety in signature verification",
         countLabel: "1 PR",
+        pillWidth: 64,
         accent: LAVENDER,
         accentDeep: LAVENDER_DEEP,
     },
@@ -387,10 +415,24 @@ const OSS_ROWS: OssRowSpec[] = [
 function renderOssCard(theme: ThemeName): string {
     const t = THEMES[theme];
     const W = 830;
-    const H = 216;
+    const H = 240;
     const washOp = theme === "light" ? 0.16 : 0.08;
-    const rowH = 32;
-    const startY = 12;
+    const rowH = 31;
+    const startY = 44;
+
+    // Header strip with clear verify-on-GitHub click affordance
+    const verifyLabel = "verify 40 PRs on GitHub ↗";
+    const verifyFont = 11;
+    const verifyW = Math.round(textWidthEm(verifyLabel) * verifyFont + 18);
+    const verifyX = W - 22 - verifyW;
+    const verifyFill = mix(t.surface, LAVENDER, theme === "light" ? 0.22 : 0.14);
+    const verifyBorder = mix(t.border, LAVENDER_DEEP, theme === "light" ? 0.4 : 0.3);
+
+    const headerXml =
+        `<text x="24" y="26.5" font-family="${FONT_STACK}" font-size="10.8" font-weight="650" letter-spacing="0.09em" fill="${t.muted}">40 MERGED UPSTREAM PRS · 30 CODE &amp; PERF + 10 BLUEPRINTS</text>` +
+        `<rect x="${verifyX}" y="12" width="${verifyW}" height="21" rx="6.5" fill="${verifyFill}" stroke="${verifyBorder}" stroke-width="1"/>` +
+        `<text x="${n(verifyX + verifyW / 2)}" y="26" text-anchor="middle" font-family="${FONT_STACK}" font-size="${verifyFont}" font-weight="600" fill="${t.ink}">${escXml(verifyLabel)}</text>` +
+        `<line x1="22" y1="40" x2="${W - 22}" y2="40" stroke="${t.border}" stroke-width="1" opacity="0.85"/>`;
 
     const rowsXml: string[] = [];
     OSS_ROWS.forEach((row, idx) => {
@@ -399,27 +441,26 @@ function renderOssCard(theme: ThemeName): string {
 
         if (idx > 0) {
             rowsXml.push(
-                `<line x1="22" y1="${y}" x2="${W - 22}" y2="${y}" stroke="${t.border}" stroke-width="1" opacity="0.65"/>`,
+                `<line x1="22" y1="${y}" x2="${W - 22}" y2="${y}" stroke="${t.border}" stroke-width="1" opacity="0.6"/>`,
             );
         }
 
-        const pillW = 62;
+        const pillW = row.pillWidth;
         const pillX = W - 22 - pillW;
         const pillFill = mix(t.surface, row.accent, theme === "light" ? 0.36 : 0.18);
         const pillStroke = mix(t.border, row.accentDeep, theme === "light" ? 0.48 : 0.36);
 
-        // Verify middle summary fits cleanly without colliding with pill
         const sumW = textWidthEm(row.summary) * 12.5;
-        if (210 + sumW > pillX - 14) {
-            throw new Error(`OSS row ${row.org} summary too wide: ${Math.round(210 + sumW)} > ${pillX - 14}`);
+        if (208 + sumW > pillX - 14) {
+            throw new Error(`OSS row ${row.org} summary too wide: ${Math.round(208 + sumW)} > ${pillX - 14}`);
         }
 
         rowsXml.push(
             `<circle cx="28" cy="${cy}" r="3.1" fill="${row.accentDeep}" opacity="0.9"/>` +
                 `<text x="41" y="${n(cy + 4.3)}" font-family="${FONT_STACK}" font-size="13.2" font-weight="650" fill="${t.ink}">${escXml(row.org)}</text>` +
-                `<text x="210" y="${n(cy + 4.2)}" font-family="${FONT_STACK}" font-size="12.5" font-weight="400" fill="${t.muted}">${escXml(row.summary)}</text>` +
+                `<text x="208" y="${n(cy + 4.2)}" font-family="${FONT_STACK}" font-size="12.5" font-weight="400" fill="${t.muted}">${escXml(row.summary)}</text>` +
                 `<rect x="${pillX}" y="${n(cy - 10.5)}" width="${pillW}" height="21" rx="10.5" fill="${pillFill}" stroke="${pillStroke}" stroke-width="1"/>` +
-                `<text x="${n(pillX + pillW / 2)}" y="${n(cy + 3.8)}" text-anchor="middle" font-family="${FONT_STACK}" font-size="11" font-weight="650" fill="${t.ink}">${escXml(row.countLabel)}</text>`,
+                `<text x="${n(pillX + pillW / 2)}" y="${n(cy + 3.8)}" text-anchor="middle" font-family="${FONT_STACK}" font-size="10.8" font-weight="650" fill="${t.ink}">${escXml(row.countLabel)}</text>`,
         );
     });
 
@@ -431,19 +472,20 @@ function renderOssCard(theme: ThemeName): string {
         `<g clip-path="url(#clip)">` +
         `<rect width="${W}" height="${H}" fill="${t.bg}"/>` +
         `<ellipse cx="755" cy="36" rx="145" ry="70" fill="${LAVENDER}" opacity="${washOp}" filter="url(#softwash)"/>` +
-        `<ellipse cx="105" cy="195" rx="140" ry="62" fill="${BLUSH}" opacity="${washOp * 0.85}" filter="url(#softwash)"/>` +
+        `<ellipse cx="105" cy="215" rx="140" ry="62" fill="${BLUSH}" opacity="${washOp * 0.85}" filter="url(#softwash)"/>` +
         `<rect width="${W}" height="${H}" fill="#fff" opacity="${n(t.sheet)}" filter="url(#sheet)"/>` +
         `<rect width="${W}" height="${H}" fill="url(#edge)"/>` +
+        headerXml +
         rowsXml.join("") +
         `<rect width="${W}" height="${H}" fill="#fff" filter="url(#grain)"/>` +
         `</g>` +
         `<rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="14" fill="none" stroke="${t.border}" stroke-width="1"/>`;
 
-    return svgDoc(W, H, "Open-Source Notes — 39 merged upstream PRs across 6 organizations", defs, body);
+    return svgDoc(W, H, "Open-Source Notes — 40 merged upstream PRs (30 code & perf + 10 blueprints), verify on GitHub", defs, body);
 }
 
 // ---------------------------------------------------------------------------
-// 3. Soft Matcha Availability Status Pill (238 x 28, rx="14")
+// 3. Soft Matcha Availability Status Pill (236 x 28, rx="14")
 // ---------------------------------------------------------------------------
 
 function renderStatusPill(theme: ThemeName): string {
@@ -488,7 +530,6 @@ interface ButtonSpec {
     icon: (ink: string, accent: string, accentDeep: string) => string;
 }
 
-// 5 slimmed pastel Care buttons (124 x 34 — fits 1 row cleanly without 4+1 wrap!)
 const CARE_BUTTONS: ButtonSpec[] = [
     {
         id: "btn-pet",
@@ -553,7 +594,6 @@ const CARE_BUTTONS: ButtonSpec[] = [
     },
 ];
 
-// 1 clean row of 5 iconic Stamp Shelf buttons (all 8 remain supported by interact.ts)
 const STAMP_BUTTONS: ButtonSpec[] = [
     {
         id: "stamp-coffee",
@@ -728,7 +768,6 @@ function renderDivider(div: DividerSpec, theme: ThemeName): string {
         return svgDoc(W, H, div.label, "", body);
     }
 
-    // Special PLAYGROUND divider with a tiny smooth Mochi-Neko peeking over the hairline rule!
     const catX = ruleStart + 18;
     const catFill = mix(LAVENDER, "#b7a696", 0.2);
     const catStroke = theme === "light" ? mix(FRAME, LAVENDER_DEEP, 0.35) : mix(t.rim, LAVENDER, 0.35);
@@ -743,29 +782,21 @@ function renderDivider(div: DividerSpec, theme: ThemeName): string {
         `<circle cx="9.7" cy="4.2" r="1.35"/>` +
         `</g>` +
         `<text x="${textX}" y="${lineY + 3.8}" font-family="${FONT_STACK}" font-size="${fontSize}" font-weight="650" letter-spacing="0.16em" fill="${t.muted}">${escXml(div.label)}</text>` +
-        // Left short rule up to peeking cat, right rule continuing after cat
         `<line x1="${ruleStart}" y1="${lineY}" x2="${catX - 4}" y2="${lineY}" stroke="${t.border}" stroke-width="1"/>` +
         `<line x1="${catX + 42}" y1="${lineY}" x2="${W - 10}" y2="${lineY}" stroke="${t.border}" stroke-width="1"/>` +
         `<circle cx="${W - 4}" cy="${lineY}" r="2" fill="${t.border}"/>` +
-        // Peeking Mochi-Neko dome + ears + pink nose + blush + two little paws hooked over lineY
         `<g transform="translate(${catX}, 3)">` +
-        // Head + pointed ears resting cleanly on y = 20 (lineY - 3)
         `<path d="M5 20C5 13 6.5 9.5 8 4.6C8.5 3.1 10.2 3 11.4 4.3L14.5 7.8C16.8 7.1 21.2 7.1 23.5 7.8L26.6 4.3C27.8 3 29.5 3.1 30 4.6C31.5 9.5 33 13 33 20Z" fill="${catFill}" stroke="${catStroke}" stroke-width="1.15" stroke-linejoin="round"/>` +
-        // Soft inner ears
         `<path d="M8.8 10.2L9.8 5.9L12.7 9Z" fill="${earInner}" opacity="0.85"/>` +
         `<path d="M29.2 10.2L28.2 5.9L25.3 9Z" fill="${earInner}" opacity="0.85"/>` +
-        // Curious oval eyes with tiny catchlights
         `<ellipse cx="14.5" cy="14.4" rx="1.6" ry="2.1" fill="${EYE}"/>` +
         `<circle cx="15" cy="13.5" r="0.55" fill="#fff8ee"/>` +
         `<ellipse cx="23.5" cy="14.4" rx="1.6" ry="2.1" fill="${EYE}"/>` +
         `<circle cx="24" cy="13.5" r="0.55" fill="#fff8ee"/>` +
-        // Plush pink nose + cheek blush
         `<ellipse cx="19" cy="16.3" rx="1.35" ry="0.9" fill="${BLUSH_DEEP}"/>` +
         `<ellipse cx="11.2" cy="16.6" rx="2.1" ry="1.15" fill="${BLUSH}" opacity="0.72"/>` +
         `<ellipse cx="26.8" cy="16.6" rx="2.1" ry="1.15" fill="${BLUSH}" opacity="0.72"/>` +
-        // Hairline shelf edge behind paws
         `<line x1="-4" y1="20" x2="42" y2="20" stroke="${t.border}" stroke-width="1"/>` +
-        // Two little curved paws hooking over the line
         `<ellipse cx="9.8" cy="20.8" rx="4.1" ry="2.6" fill="${pawFill}" stroke="${catStroke}" stroke-width="1.05"/>` +
         `<ellipse cx="28.2" cy="20.8" rx="4.1" ry="2.6" fill="${pawFill}" stroke="${catStroke}" stroke-width="1.05"/>` +
         `</g>`;
