@@ -375,7 +375,7 @@
 <g><title>2026-12-23: 7 contributions</title><polygon points="647,281.2 655,285.2 655,306 647,302" fill="#c67d97"/><polygon points="663,281.2 655,285.2 655,306 663,302" fill="#aa6b82"/><polygon points="655,277.2 663,281.2 655,285.2 647,281.2" fill="#e691b0"/></g>
 <g><title>2026-12-24: 10 contributions</title><polygon points="639,278 647,282 647,310 639,306" fill="#8272c9"/><polygon points="655,278 647,282 647,310 655,306" fill="#7062ad"/><polygon points="647,274 655,278 647,282 639,278" fill="#9785ea"/></g>
 <g><title>2026-12-25: 2 contributions</title><polygon points="631,301.2 639,305.2 639,314 631,310" fill="#a89bc1"/><polygon points="647,301.2 639,305.2 639,314 647,310" fill="#9085a6"/><polygon points="639,297.2 647,301.2 639,305.2 631,301.2" fill="#c3b4e0"/></g>
-<g><title>2026-12-26: 4 contributions</title><polygon points="623,300.4 631,304.4 631,318 623,314" fill="#5ca198"/><polygon points="639,300.4 631,304.4 631,318 639,314" fill="#4f8a83"/><polygon points="631,296.4 639,300.4 631,304.4 623,300.4" fill="#6bbbb1"/></g>
+<g><title>2026-12-26: 9 contributions</title><polygon points="623,288.4 631,292.4 631,318 623,314" fill="#c67d97"/><polygon points="639,288.4 631,292.4 631,318 639,314" fill="#aa6b82"/><polygon points="631,284.4 639,288.4 631,292.4 623,288.4" fill="#e691b0"/></g>
 <text x="215" y="132" font-size="10.5" font-weight="500" fill="#76726d">jan</text>
 <text x="255" y="152" font-size="10.5" font-weight="500" fill="#76726d">feb</text>
 <text x="287" y="168" font-size="10.5" font-weight="500" fill="#76726d">mar</text>
@@ -408,7 +408,7 @@
 <g opacity="0"><animateTransform attributeName="transform" type="translate" values="23 2;26 -9" dur="2.6s" begin="2.1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.2;0.7;1" dur="2.6s" begin="2.1s" repeatCount="indefinite"/><g transform="scale(0.42)"><path d="M0 3C0 0 -5 -2 -5 2C-5 5 0 8 0 10C0 8 5 5 5 2C5 -2 0 0 0 3Z" fill="#e595aa"/></g></g>
 </g></g>
 <g class="mochi-iso-legend" aria-hidden="true"><text x="780" y="29" text-anchor="end" font-size="10.5" fill="#76726d" fill-opacity=".85">less</text><rect x="786" y="21.5" width="8" height="8" rx="2.2" fill="#e6dfd5" stroke="#ddd6ca" stroke-width="0.6"/><rect x="798" y="21.5" width="8" height="8" rx="2.2" fill="#c3b4e0"/><rect x="810" y="21.5" width="8" height="8" rx="2.2" fill="#6bbbb1"/><rect x="822" y="21.5" width="8" height="8" rx="2.2" fill="#e691b0"/><rect x="834" y="21.5" width="8" height="8" rx="2.2" fill="#9785ea"/><text x="848" y="29" font-size="10.5" fill="#76726d" fill-opacity=".85">more</text></g>
-<text x="20" y="331" font-size="12" fill="#76726d">neko's year in commits · 802 contributions · 5-day streak · refreshed every 6h</text>
+<text x="20" y="331" font-size="12" fill="#76726d">neko's year in commits · 807 contributions · 5-day streak · refreshed every 6h</text>
 <rect width="894" height="344" rx="14" filter="url(#iso-grain)"/>
 </g>
 <rect x="0.5" y="0.5" width="893" height="343" rx="13.5" fill="none" stroke="#ddd6ca"/>
