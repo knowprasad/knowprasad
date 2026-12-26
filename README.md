@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <samp><a href="https://knowprasad.me">knowprasad.me</a> &middot; <a href="https://drive.google.com/file/d/1REYzwpJt6balsEJT7SCILcbMif1Xoz6i/view?usp=sharing">resume</a> &middot; <a href="https://www.linkedin.com/in/knowprasad">linkedin</a> &middot; <a href="https://x.com/knowprasad">x</a> &middot; <a href="mailto:prsdx.dev@gmail.com">email</a> &middot; <a href="https://codeforces.com/profile/knowprasad">codeforces</a> &middot; <a href="https://github.com/knowprasad/YourTomo">yourtomo</a></samp>
+  <samp><a href="https://knowprasad.me">knowprasad.me</a> &middot; <a href="https://drive.google.com/file/d/1REYzwpJt6balsEJT7SCILcbMif1Xoz6i/view?usp=sharing">resume</a> &middot; <a href="https://www.linkedin.com/in/knowprasad">linkedin</a> &middot; <a href="https://x.com/knowprasad">x</a> &middot; <a href="mailto:prsdx.dev@gmail.com">email</a> &middot; <a href="https://codeforces.com/profile/prsdx">codeforces</a> &middot; <a href="https://github.com/knowprasad/YourTomo">yourtomo</a></samp>
 </p>
 
 <br>
